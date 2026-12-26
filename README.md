@@ -4,6 +4,25 @@ A lightweight, single-port **bilingual Amharic (አማርኛ) & English Speech-t
 
 ---
 
+## Group Members
+
+| No. | Name | ID |
+| :-: | :--- | :---: |
+| 1 | Andebet Tesfa | 160158 |
+| 2 | Eyual Yimer | 160536 |
+| 3 | Genet Zewdu | 160588 |
+| 4 | Kibret Belay | 160773 |
+| 5 | Mahilet Mengstu | 160812 |
+| 6 | Meaza Tesfaye | 160839 |
+| 7 | Melat Gugsa | 160884 |
+| 8 | Mihiret Asregid | 160935 |
+| 9 | Tirualem Cheire | 161236 |
+| 10 | Woynshet Abebaw | 161279 |
+| 11 | Yimen Anmaw | 161329 |
+| 12 | Zelekew Belay | 161374 |
+
+---
+
 ## AI System Architecture
 
 Traditional voice assistants use a **3-stage cascaded pipeline**:
